@@ -1,4 +1,4 @@
-# Bloom Digital — Website Template
+# Web Simplify — Website Template
 
 A conversion-focused, responsive website built with HTML5, CSS3, Bootstrap 5, and
 vanilla JavaScript for a web design / digital marketing agency targeting small
@@ -48,7 +48,7 @@ connection is needed to see full styling.
    photography — swap these for your own photos or licensed stock before going live.
 2. **Update contact details**: phone number (`tel:` and `wa.me` links), email,
    and office addresses are placeholders — search for `+18005551234` and
-   `hello@bloomdigital.studio` in `index.html` and replace them.
+   `info.websimplify@gmail.com` in `index.html` and replace them.
 3. **Connect the contact form** to an actual email/CRM (see WordPress notes below).
 4. **Update social links** in the footer (currently `href="#"`).
 
